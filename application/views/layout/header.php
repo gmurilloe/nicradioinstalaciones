@@ -86,7 +86,7 @@ $nic_titulo    = isset($titulo) ? $titulo : 'NIC Radioinstalaciones | Torres, En
       <span class="nic-topbar-lema">Torres &nbsp;|&nbsp; Microondas &nbsp;|&nbsp; Enlaces</span>
       <ul class="nic-topbar-datos">
         <li><?php echo nic_icon('pin'); ?> Mérida, Yucatán</li>
-        <li><a href="tel:+529994816523"><?php echo nic_icon('phone'); ?> (999) 481 65 23</a></li>
+        <li><a href="tel:+529994816523"><?php echo nic_icon('phone'); ?> (999) 1 99 75 46</a></li>
         <li class="nic-hide-sm"><a href="mailto:ezequiel.castro@nicradioinstalaciones.com"><?php echo nic_icon('mail'); ?> ezequiel.castro@nicradioinstalaciones.com</a></li>
       </ul>
     </div>

@@ -251,7 +251,7 @@ $clientes = array(
     </div>
     <div class="nic-cta-actions">
       <a class="nic-btn nic-btn-red nic-btn-lg" href="/nicradioinstalaciones/contacto.html">Solicita un presupuesto</a>
-      <a class="nic-btn nic-btn-ghost nic-btn-lg" href="tel:+529994816523"><?php echo nic_icon('phone'); ?> (999) 481 65 23</a>
+      <a class="nic-btn nic-btn-ghost nic-btn-lg" href="tel:+529994816523"><?php echo nic_icon('phone'); ?> (999) 1 99 75 46</a>
     </div>
   </div>
 </section>

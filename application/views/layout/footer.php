@@ -23,7 +23,7 @@
           <h4>Contáctenos</h4>
           <ul class="nic-footer-contact">
             <li><?php echo nic_icon('pin'); ?><span>Calle 135 No. 568 por 68 y 70, Col. San Antonio Xluch, Mérida, Yucatán, México.</span></li>
-            <li><?php echo nic_icon('phone'); ?><span><a href="tel:+529994816523">(999) 481 65 23</a> · <a href="tel:+529999494812">(999) 949 48 12</a></span></li>
+            <li><?php echo nic_icon('phone'); ?><span><a href="tel:+529991997546">(999) 1 99 75 46</a> · <a href="tel:+529999494812">(999) 949 48 12</a></span></li>
             <li><?php echo nic_icon('mail'); ?><span><a href="mailto:ezequiel.castro@nicradioinstalaciones.com">ezequiel.castro@nicradioinstalaciones.com</a></span></li>
           </ul>
         </div>

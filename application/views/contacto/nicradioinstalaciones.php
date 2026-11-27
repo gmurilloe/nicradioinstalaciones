@@ -58,7 +58,7 @@
         <div class="nic-info">
           <a class="nic-info-item" href="tel:+529994816523">
             <span class="nic-info-ico"><?php echo nic_icon('phone'); ?></span>
-            <span><small>Teléfonos</small>(999) 481 65 23<br />(999) 949 48 12</span>
+            <span><small>Teléfonos</small>(999) 1 99 75 46<br />(999) 949 48 12</span>
           </a>
           <a class="nic-info-item" href="mailto:ezequiel.castro@nicradioinstalaciones.com">
             <span class="nic-info-ico"><?php echo nic_icon('mail'); ?></span>
